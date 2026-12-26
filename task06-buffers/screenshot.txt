@@ -1,0 +1,12 @@
+$ gcc -o copybuf src/copybuf.c
+$ ./copybuf
+buffer 1 bytes: 10001 read() calls, 407.79 ms
+buffer 512 bytes: 21 read() calls, 1.04 ms
+buffer 4096 bytes: 4 read() calls, 0.41 ms
+buffer 65536 bytes: 2 read() calls, 0.27 ms
+
+$ strace -c -e read ./copybuf
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.123118          12     10029           read
+------ ----------- ----------- --------- --------- ----------------

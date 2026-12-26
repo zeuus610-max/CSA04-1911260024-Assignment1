@@ -1,0 +1,9 @@
+buffer 1 bytes: 10001 read() calls, 1597.46 ms
+buffer 512 bytes: 21 read() calls, 7.67 ms
+buffer 4096 bytes: 4 read() calls, 0.27 ms
+buffer 65536 bytes: 2 read() calls, 0.55 ms
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.123118          12     10029           read
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.123118          12     10029           total
