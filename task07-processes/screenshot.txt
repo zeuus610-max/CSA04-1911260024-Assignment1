@@ -1,0 +1,17 @@
+$ gcc -o minishell src/minishell.c
+$ ./minishell
+shell: running job 1
+42
+job 1 exit status 0
+shell: running job 2
+job 2 exit status 3
+
+$ gcc -o minishell_double src/minishell_double.c
+$ ./minishell_double > double_print.txt
+$ cat double_print.txt
+shell: running job 1
+42
+job 1 exit status 0
+shell: running job 2
+shell: running job 2
+job 2 exit status 3
