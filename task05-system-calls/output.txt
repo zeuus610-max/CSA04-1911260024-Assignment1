@@ -1,0 +1,3 @@
+wrote 43 bytes
+read 43 bytes: Hello from sysdemo – patient record test
+fgets: Hello from sysdemo – patient record test
