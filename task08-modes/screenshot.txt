@@ -1,0 +1,4 @@
+$ gcc -o cli_test src/cli_test.c
+$ ./cli_test
+About to execute cli (clear interrupt flag) in user mode...
+Caught signal 11 – privileged instruction refused in user mode
