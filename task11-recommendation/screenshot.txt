@@ -1,0 +1,5 @@
+============================================================
+  Terminal / evidence capture – task11-recommendation
+  (No executable code for this written task)
+  See README.md for the full evaluation.
+============================================================
