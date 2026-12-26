@@ -4,8 +4,8 @@
 
 | Field              | Value                          |
 |--------------------|--------------------------------|
-| Student Name       | _____________________________  |
-| Register Number    | _____________________________  |
+| Student Name       | Tharun                         |
+| Register Number    | 1911260024                     |
 | Course / Subject   | Operating Systems              |
 | Linux Distribution | Ubuntu 24.04 LTS (kernel 6.12) |
 | Compiler           | gcc 13.3.0                     |
