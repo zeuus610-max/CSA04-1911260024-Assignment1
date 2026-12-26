@@ -1,0 +1,11 @@
+$ gcc -o measure src/measure.c -lpthread
+$ ./measure
+1000 processes (fork+wait): 274.3 ms
+1000 threads (create+join): 46.5 ms
+
+$ /usr/bin/time -p ./measure
+1000 processes (fork+wait): 265.8 ms
+1000 threads (create+join): 45.6 ms
+real 0.52
+user 0.10
+sys 0.14

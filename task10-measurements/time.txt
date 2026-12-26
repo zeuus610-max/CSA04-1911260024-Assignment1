@@ -1,0 +1,7 @@
+1000 processes (fork+wait): 265.8 ms
+1000 threads (create+join): 45.6 ms
+
+(See Task 6 for buffer-size / strace measurements)
+real 0.52
+user 0.10
+sys 0.14
